@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>我的第一個互動網站</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f5f5f5;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    #box {
+      width: 200px;
+      height: 200px;
+      margin: 20px auto;
+      background-color: skyblue;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>我的第一個互動網站 🚀</h1>
+  <p>點擊按鈕，看看會發生什麼</p>
+
+  <div id="box">0</div>
+
+  <button onclick="changeBox()">點我！</button>
+
+  <script>
+    let count = 0;
+
+    function changeBox() {
+      count++;
+      const box = document.getElementById("box");
+
+      // 改數字
+      box.innerText = count;
+
+      // 隨機顏色
+      const r = Math.floor(Math.random() * 256);
+      const g = Math.floor(Math.random() * 256);
+      const b = Math.floor(Math.random() * 256);
+
+      box.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+    }
+  </script>
+
+</body>
+</html>
